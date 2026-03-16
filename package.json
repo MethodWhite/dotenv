@@ -1,0 +1,39 @@
+{
+  "name": "@methodwhite/dotenv",
+  "version": "17.3.1-secure.1",
+  "description": "Loads environment variables from .env file with enhanced security",
+  "main": "lib/main.js",
+  "types": "lib/main.d.ts",
+  "exports": {
+    ".": {
+      "types": "./lib/main.d.ts",
+      "require": "./lib/main.js",
+      "default": "./lib/main.js"
+    },
+    "./config": "./config.js",
+    "./config.js": "./config.js",
+    "./lib/env-options": "./lib/env-options.js",
+    "./lib/env-options.js": "./lib/env-options.js",
+    "./lib/cli-options": "./lib/cli-options.js",
+    "./lib/cli-options.js": "./lib/cli-options.js",
+    "./package.json": "./package.json"
+  },
+  "keywords": [
+    "dotenv",
+    "env",
+    "environment",
+    "security"
+  ],
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/MethodWhite/dotenv.git"
+  },
+  "author": {
+    "name": "MethodWhite",
+    "email": "MethodWhite.developer@gmail.com"
+  },
+  "license": "BSD-2-Clause",
+  "engines": {
+    "node": ">= 12"
+  }
+}
